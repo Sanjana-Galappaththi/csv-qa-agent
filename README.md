@@ -147,16 +147,4 @@ The tests use a scripted fake LLM, so they run offline and cost nothing. They co
 - The LLM reviewer can be wrong; the `verified` flag means "passed the checks", not "guaranteed correct". Always look at `--show-code` for important results.
 - Ideas: chart generation, multi-file support, a Streamlit web UI, caching, an evaluation set of questions with known answers.
 
-## Push to GitHub
 
-```bash
-cd csv-qa-agent
-git init
-git add .
-git commit -m "Initial commit: CSV question-answering agent"
-git branch -M main
-git remote add origin https://github.com/<your-username>/csv-qa-agent.git
-git push -u origin main
-```
-
-Create the empty repository `csv-qa-agent` on github.com first (no README/.gitignore/license, since the project already has them).
